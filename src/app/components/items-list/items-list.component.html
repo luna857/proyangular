@@ -1,0 +1,10 @@
+<h3>Items</h3>
+
+<ul>
+  <li *ngFor="let i of items$ | async">
+    {{ i.id }} — {{ i.name }}
+  </li>
+</ul>
+
+<input #text placeholder="Nombre del nuevo item">
+<button (click)="add(text)">Agregar</button>
